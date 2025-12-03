@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Форма обратной связи</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Contact form</h1>
+
+    <form class="contact-form">
+      <!-- Full name -->
+      <div class="form-block">
+        <label class="block-label">Full name</label>
+        <div class="row">
+          <div class="field half">
+            <input type="text" name="first_name" placeholder="First Name" />
+          </div>
+          <div class="field half">
+            <input type="text" name="last_name" placeholder="Last Name" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Address -->
+      <div class="form-block">
+        <label class="block-label">Address</label>
+        <div class="row">
+          <div class="field full">
+            <input type="text" name="street" placeholder="Street Address" />
+          </div>
+        </div>
+        <div class="row">
+          <div class="field third">
+            <input type="text" name="city" placeholder="City" />
+          </div>
+          <div class="field third">
+            <input type="text" name="state" placeholder="State" />
+          </div>
+          <div class="field third">
+            <input type="text" name="zip" placeholder="ZIP Code" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact info -->
+      <div class="form-block">
+        <label class="block-label">Contact Information</label>
+        <div class="row">
+          <div class="field half">
+            <input type="email" name="email" placeholder="Email" />
+          </div>
+          <div class="field half">
+            <input type="tel" name="phone" placeholder="Phone" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Message -->
+      <div class="form-block">
+        <label class="block-label">Questions / Comments</label>
+        <div class="row">
+          <div class="field full">
+            <textarea name="message" rows="4" placeholder="Message"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checkbox -->
+      <div class="form-block checkbox-block">
+        <label>
+          <input type="checkbox" name="subscribe" />
+          <span>Update me on deals and special offers via email.</span>
+        </label>
+      </div>
+
+      <!-- Submit button -->
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+  </body>
+</html>
